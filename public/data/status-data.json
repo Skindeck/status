@@ -8,7 +8,7 @@
     "description": "System status, uptime history, and incident communication for SkinDeck services.",
     "pollIntervalMinutes": 5
   },
-  "generatedAt": "2026-12-01T10:57:29.218Z",
+  "generatedAt": "2026-12-01T11:27:38.143Z",
   "overall": {
     "status": "outage",
     "title": "Partial Service Outage",
@@ -17,8 +17,8 @@
   "metrics": {
     "monitoredServices": 4,
     "operationalServices": 3,
-    "averageResponseTime24h": 2706,
-    "uptime90d": 0.9577886710239651
+    "averageResponseTime24h": 2666,
+    "uptime90d": 0.9575625680087052
   },
   "services": [
     {
@@ -29,15 +29,14 @@
       "target": "https://skindeck.com",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-01T10:57:13.036Z",
-      "responseTime": 252,
+      "lastCheckedAt": "2026-12-01T11:27:27.646Z",
+      "responseTime": 217,
       "httpCode": 429,
       "latestError": null,
       "uptime90d": 1,
       "uptime24h": 1,
-      "averageResponseTime24h": 221,
+      "averageResponseTime24h": 220,
       "sparkline": [
-        122,
         130,
         235,
         167,
@@ -84,7 +83,8 @@
         228,
         182,
         230,
-        252
+        252,
+        217
       ],
       "dailyBars": [
         {
@@ -715,7 +715,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 252
+          "averageResponseTime": 235
         }
       ]
     },
@@ -727,15 +727,14 @@
       "target": "https://api.skindeck.com",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-01T10:57:16.517Z",
-      "responseTime": 3472,
+      "lastCheckedAt": "2026-12-01T11:27:28.120Z",
+      "responseTime": 464,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.9662309368191722,
+      "uptime90d": 0.9662676822633297,
       "uptime24h": 1,
-      "averageResponseTime24h": 1295,
+      "averageResponseTime24h": 1088,
       "sparkline": [
-        797,
         499,
         337,
         264,
@@ -782,7 +781,8 @@
         107,
         131,
         283,
-        3472
+        3472,
+        464
       ],
       "dailyBars": [
         {
@@ -1413,7 +1413,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 3472
+          "averageResponseTime": 1968
         }
       ]
     },
@@ -1425,15 +1425,14 @@
       "target": "https://api.skindeck.com/health/market",
       "kind": "http",
       "currentStatus": "outage",
-      "lastCheckedAt": "2026-12-01T10:57:21.964Z",
-      "responseTime": 5442,
+      "lastCheckedAt": "2026-12-01T11:27:33.262Z",
+      "responseTime": 5137,
       "httpCode": 503,
       "latestError": "Unexpected status code 503",
-      "uptime90d": 0.8758169934640523,
-      "uptime24h": 0.3333333333333333,
-      "averageResponseTime24h": 4065,
+      "uptime90d": 0.8748639825897715,
+      "uptime24h": 0.25,
+      "averageResponseTime24h": 4333,
       "sparkline": [
-        6494,
         5522,
         5158,
         5300,
@@ -1480,7 +1479,8 @@
         5048,
         1628,
         5125,
-        5442
+        5442,
+        5137
       ],
       "dailyBars": [
         {
@@ -2123,15 +2123,14 @@
       "target": "https://api.skindeck.com/health/inventory",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-01T10:57:28.798Z",
-      "responseTime": 6830,
+      "lastCheckedAt": "2026-12-01T11:27:37.623Z",
+      "responseTime": 4358,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.9891067538126361,
+      "uptime90d": 0.9891186071817193,
       "uptime24h": 1,
-      "averageResponseTime24h": 5243,
+      "averageResponseTime24h": 5022,
       "sparkline": [
-        4111,
         4693,
         8372,
         3481,
@@ -2178,7 +2177,8 @@
         2651,
         6110,
         2790,
-        6830
+        6830,
+        4358
       ],
       "dailyBars": [
         {
@@ -2809,7 +2809,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 6830
+          "averageResponseTime": 5594
         }
       ]
     }
