@@ -8,7 +8,7 @@
     "description": "System status, uptime history, and incident communication for SkinDeck services.",
     "pollIntervalMinutes": 5
   },
-  "generatedAt": "2026-12-17T12:52:53.077Z",
+  "generatedAt": "2026-12-17T16:02:59.129Z",
   "overall": {
     "status": "operational",
     "title": "All Systems Operational",
@@ -17,8 +17,8 @@
   "metrics": {
     "monitoredServices": 4,
     "operationalServices": 4,
-    "averageResponseTime24h": 1617,
-    "uptime90d": 0.9808959156785243
+    "averageResponseTime24h": 1777,
+    "uptime90d": 0.9808707124010554
   },
   "services": [
     {
@@ -29,15 +29,14 @@
       "target": "https://skindeck.com",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-17T12:52:47.036Z",
-      "responseTime": 218,
+      "lastCheckedAt": "2026-12-17T16:02:47.361Z",
+      "responseTime": 155,
       "httpCode": 429,
       "latestError": null,
       "uptime90d": 1,
       "uptime24h": 1,
-      "averageResponseTime24h": 226,
+      "averageResponseTime24h": 218,
       "sparkline": [
-        271,
         130,
         195,
         167,
@@ -84,7 +83,8 @@
         152,
         327,
         151,
-        218
+        218,
+        155
       ],
       "dailyBars": [
         {
@@ -715,7 +715,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 202
+          "averageResponseTime": 194
         }
       ]
     },
@@ -727,15 +727,14 @@
       "target": "https://api.skindeck.com",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-17T12:52:47.382Z",
-      "responseTime": 335,
+      "lastCheckedAt": "2026-12-17T16:02:47.467Z",
+      "responseTime": 98,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.997364953886693,
+      "uptime90d": 0.9973614775725593,
       "uptime24h": 1,
-      "averageResponseTime24h": 475,
+      "averageResponseTime24h": 433,
       "sparkline": [
-        189,
         128,
         347,
         1366,
@@ -782,7 +781,8 @@
         421,
         282,
         122,
-        335
+        335,
+        98
       ],
       "dailyBars": [
         {
@@ -1413,7 +1413,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 263
+          "averageResponseTime": 235
         }
       ]
     },
@@ -1425,15 +1425,14 @@
       "target": "https://api.skindeck.com/health/market",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-17T12:52:48.661Z",
-      "responseTime": 1273,
+      "lastCheckedAt": "2026-12-17T16:02:48.561Z",
+      "responseTime": 1088,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.932806324110672,
+      "uptime90d": 0.9327176781002638,
       "uptime24h": 1,
-      "averageResponseTime24h": 1881,
+      "averageResponseTime24h": 1793,
       "sparkline": [
-        1866,
         2210,
         2509,
         2911,
@@ -1480,7 +1479,8 @@
         1348,
         1196,
         1154,
-        1273
+        1273,
+        1088
       ],
       "dailyBars": [
         {
@@ -2111,7 +2111,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 1239
+          "averageResponseTime": 1214
         }
       ]
     },
@@ -2123,15 +2123,14 @@
       "target": "https://api.skindeck.com/health/inventory",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-17T12:52:52.517Z",
-      "responseTime": 3853,
+      "lastCheckedAt": "2026-12-17T16:02:58.656Z",
+      "responseTime": 10092,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.9934123847167325,
-      "uptime24h": 0.875,
-      "averageResponseTime24h": 3887,
+      "uptime90d": 0.9934036939313984,
+      "uptime24h": 0.8888888888888888,
+      "averageResponseTime24h": 4663,
       "sparkline": [
-        4946,
         3830,
         6061,
         3976,
@@ -2178,7 +2177,8 @@
         null,
         2817,
         2579,
-        3853
+        3853,
+        10092
       ],
       "dailyBars": [
         {
@@ -2806,10 +2806,10 @@
         },
         {
           "date": "2026-12-17T00:00:00.000Z",
-          "label": "80% uptime",
+          "label": "83.33% uptime",
           "status": "outage",
-          "availability": 0.8,
-          "averageResponseTime": 3493
+          "availability": 0.8333333333333334,
+          "averageResponseTime": 4812
         }
       ]
     }
