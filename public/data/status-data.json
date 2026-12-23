@@ -8,17 +8,17 @@
     "description": "System status, uptime history, and incident communication for SkinDeck services.",
     "pollIntervalMinutes": 5
   },
-  "generatedAt": "2026-12-23T02:49:22.036Z",
+  "generatedAt": "2026-12-23T07:54:36.220Z",
   "overall": {
-    "status": "outage",
-    "title": "Partial Service Outage",
-    "message": "Market is currently unavailable."
+    "status": "operational",
+    "title": "All Systems Operational",
+    "message": "All monitored services are responding normally."
   },
   "metrics": {
     "monitoredServices": 4,
-    "operationalServices": 3,
-    "averageResponseTime24h": 4245,
-    "uptime90d": 0.9799046321525885
+    "operationalServices": 4,
+    "averageResponseTime24h": 4455,
+    "uptime90d": 0.9798772169167803
   },
   "services": [
     {
@@ -29,15 +29,14 @@
       "target": "https://skindeck.com",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-23T02:49:07.768Z",
-      "responseTime": 188,
+      "lastCheckedAt": "2026-12-23T07:54:12.141Z",
+      "responseTime": 202,
       "httpCode": 429,
       "latestError": null,
       "uptime90d": 1,
       "uptime24h": 1,
-      "averageResponseTime24h": 229,
+      "averageResponseTime24h": 217,
       "sparkline": [
-        328,
         566,
         1218,
         355,
@@ -84,7 +83,8 @@
         268,
         301,
         222,
-        188
+        188,
+        202
       ],
       "dailyBars": [
         {
@@ -715,7 +715,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 205
+          "averageResponseTime": 204
         }
       ]
     },
@@ -727,15 +727,14 @@
       "target": "https://api.skindeck.com",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-23T02:49:08.919Z",
-      "responseTime": 1124,
+      "lastCheckedAt": "2026-12-23T07:54:18.382Z",
+      "responseTime": 6233,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.997275204359673,
+      "uptime90d": 0.9972714870395635,
       "uptime24h": 1,
-      "averageResponseTime24h": 2983,
+      "averageResponseTime24h": 3300,
       "sparkline": [
-        2627,
         807,
         219,
         480,
@@ -782,7 +781,8 @@
         5062,
         5413,
         3932,
-        1124
+        1124,
+        6233
       ],
       "dailyBars": [
         {
@@ -1413,7 +1413,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 2528
+          "averageResponseTime": 3763
         }
       ]
     },
@@ -1424,16 +1424,15 @@
       "description": "Market availability and health of the item listing pipeline.",
       "target": "https://api.skindeck.com/health/market",
       "kind": "http",
-      "currentStatus": "outage",
-      "lastCheckedAt": "2026-12-23T02:49:15.480Z",
-      "responseTime": 6557,
-      "httpCode": 503,
-      "latestError": "Unexpected status code 503",
-      "uptime90d": 0.9291553133514986,
+      "currentStatus": "operational",
+      "lastCheckedAt": "2026-12-23T07:54:27.648Z",
+      "responseTime": 9261,
+      "httpCode": 200,
+      "latestError": null,
+      "uptime90d": 0.9290586630286494,
       "uptime24h": 0.8888888888888888,
-      "averageResponseTime24h": 5834,
+      "averageResponseTime24h": 6253,
       "sparkline": [
-        3665,
         2976,
         2375,
         1658,
@@ -1480,7 +1479,8 @@
         7537,
         8951,
         4168,
-        6557
+        6557,
+        9261
       ],
       "dailyBars": [
         {
@@ -2108,10 +2108,10 @@
         },
         {
           "date": "2026-12-23T00:00:00.000Z",
-          "label": "50% uptime",
+          "label": "66.67% uptime",
           "status": "outage",
-          "availability": 0.5,
-          "averageResponseTime": 4168
+          "availability": 0.6666666666666666,
+          "averageResponseTime": 6715
         }
       ]
     },
@@ -2123,15 +2123,14 @@
       "target": "https://api.skindeck.com/health/inventory",
       "kind": "http",
       "currentStatus": "operational",
-      "lastCheckedAt": "2026-12-23T02:49:21.650Z",
-      "responseTime": 6168,
+      "lastCheckedAt": "2026-12-23T07:54:35.872Z",
+      "responseTime": 8220,
       "httpCode": 200,
       "latestError": null,
-      "uptime90d": 0.9931880108991825,
+      "uptime90d": 0.9931787175989086,
       "uptime24h": 1,
-      "averageResponseTime24h": 7932,
+      "averageResponseTime24h": 8050,
       "sparkline": [
-        3885,
         4263,
         5782,
         4754,
@@ -2178,7 +2177,8 @@
         8322,
         9514,
         8154,
-        6168
+        6168,
+        8220
       ],
       "dailyBars": [
         {
@@ -2809,7 +2809,7 @@
           "label": "100% uptime",
           "status": "operational",
           "availability": 1,
-          "averageResponseTime": 7161
+          "averageResponseTime": 7514
         }
       ]
     }
